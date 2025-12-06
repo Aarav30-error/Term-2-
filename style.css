@@ -1,0 +1,86 @@
+/* General Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.app-container {
+    background: white;
+    width: 400px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Button Styles */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+    transition: opacity 0.2s;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.start { background-color: #28a745; color: white; }
+.stop  { background-color: #dc3545; color: white; }
+.save  { background-color: #007bff; color: white; width: 100%; margin-top: 10px;}
+
+/* The Live Speech Box */
+.live-output {
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    min-height: 80px;
+    background-color: #fafafa;
+    text-align: left;
+}
+
+.placeholder { color: #888; font-style: italic; }
+
+/* The History Tickets (The <ul> and <li>) */
+ul {
+    list-style-type: none; /* Removes bullet points */
+    padding: 0;
+}
+
+/* This is the "Ticket" Style */
+.history-ticket {
+    background: #fff;
+    border-left: 5px solid #007bff; /* Blue accent on left */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+}
+
+.ticket-text {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #999;
+    font-size: 1.2rem;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.delete-btn:hover { color: red; }

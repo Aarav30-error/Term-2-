@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>🎙️ Voice Notes</h1>
+
+        <div class="controls">
+            <button id="startBtn" class="btn start">Start Listening</button>
+            <button id="stopBtn" class="btn stop" disabled>Stop</button>
+        </div>
+
+        <div class="live-output">
+            <p id="diagnostic" class="placeholder">Press start and speak...</p>
+        </div>
+        
+        <button id="saveBtn" class="btn save" disabled>Save to History</button>
+
+        <hr>
+
+        <h2>History Tickets</h2>
+        <ul id="historyList">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
